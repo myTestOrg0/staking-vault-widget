@@ -1,0 +1,11 @@
+name: VEX image scope test
+on:
+  push:
+    branches: [test/vex-image-scope]
+permissions:
+  contents: read
+jobs:
+  scan:
+    uses: myTestOrg0/actions/.github/workflows/k8s-trivy-vex-image-scope-test.yml@test/vex-image-scope
+    with:
+      image_name: staking-vault-widget
