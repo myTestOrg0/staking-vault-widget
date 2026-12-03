@@ -1,0 +1,11 @@
+name: scan parity main vs PR 41
+on:
+  push:
+    branches: [test/merge-check-parity]
+permissions:
+  contents: read
+jobs:
+  parity:
+    uses: myTestOrg0/actions/.github/workflows/k8s-scan-parity.yml@test/merge-check-parity
+    with:
+      pr_ref: 7d216f47a6f2ff2648c65dc4ec9e50160da06129
